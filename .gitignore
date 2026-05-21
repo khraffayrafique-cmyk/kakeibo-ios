@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Capacitor iOS — exclude generated/derived files but keep source
+ios/App/Pods/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/.DS_Store
+ios/App/App.xcworkspace/xcuserdata/
+ios/App/App.xcodeproj/xcuserdata/
+ios/App/App.xcodeproj/project.xcworkspace/xcuserdata/
+ios/App/DerivedData/
+ios/App/build/
+
+# macOS
+.DS_Store
+**/.DS_Store
+*.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# Xcode
+*.xccheckout
+*.xcscmblueprint
+
+# CocoaPods lock (commit this if you want reproducible builds)
+# ios/App/Podfile.lock
